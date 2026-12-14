@@ -1,0 +1,15 @@
+permalink	name	country_code	category_list
+/org/demo-aster	Aster Relay Labs	USA	Analytics|Technology
+/org/demo-birch	Birch Process Works	USA	Enterprise 2.0
+/org/demo-cove	Cove Signal Studio	USA	Communications
+/org/demo-drift	Drift Carbon Systems	USA	Clean Technology
+/org/demo-elm	Elm Sensor Design	GBR	Analytics
+/org/demo-flint	Flint Robotics Group	GBR	Robotics
+/org/demo-grove	Grove Care Systems	GBR	Health Care
+/org/demo-harbor	Harbor Metrics Labs	IND	Analytics
+/org/demo-iris	Iris Network Tools	IND	Communications
+/org/demo-juniper	Juniper Device Works	IND	Robotics
+/org/demo-kite	Kite Materials Lab	CHN	Clean Technology
+/org/demo-linden	Linden Data Works	CAN	Analytics
+/org/demo-marrow	Marrow Systems Research		Clean Technology
+/org/demo-north	North Field Studio	USA	Experimental Hardware

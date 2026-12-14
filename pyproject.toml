@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "venture-market-screening"
+version = "0.1.0"
+description = "Reproducible funding, market, and sector screening for venture research"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2,<4", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab>=4,<5"]
+
+[project.scripts]
+venture-screen = "venture_screening.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
